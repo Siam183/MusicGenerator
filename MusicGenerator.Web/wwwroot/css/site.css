@@ -1,0 +1,70 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+/* Album cover image */
+.album-cover {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* Expandable song details */
+.song-row {
+    cursor: pointer;
+}
+
+.song-row:hover {
+    background-color: #f8f9fa;
+}
+
+.song-details {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    padding: 15px;
+}
+
+.cover-large {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.2);
+}
+
+.song-info {
+    flex: 1;
+}
+
+.song-info h5 {
+    margin-bottom: 10px;
+}
+
+.song-info p {
+    margin-bottom: 10px;
+}
+
+.details-row td {
+    background: #fafafa;
+}
